@@ -49,13 +49,13 @@
 
 ## 🚀 Featured Projects  
 
-🔹 **[Self Driving Car (Deep Learning + CV)](https://github.com/vishalkanaujiya/self-driving-car-dl)**  
+🔹 **[Self Driving Car (Deep Learning + CV)](https://github.com/vishalkannaujiya/self-driving-car-dl)**  
 Implemented lane detection & object recognition for autonomous driving.  
 
-🔹 **[Brain Tumor Detection (CNN + Flask)](https://github.com/vishalkanaujiya/brain-tumor-detection)**  
+🔹 **[Brain Tumor Detection (CNN + Flask)](https://github.com/vishalkannaujiya/brain-tumor-detection)**  
 Medical imaging project for brain tumor classification.  
 
-🔹 **[Customer Segmentation (ML + SQL)](https://github.com/vishalkanaujiya/customer-segmentation-ml)**  
+🔹 **[Customer Segmentation (ML + SQL)](https://github.com/vishalkannaujiya/customer-segmentation-ml)**  
 Applied clustering to group customers for business insights.  
 
 🔹 **[Stock Price Prediction (LSTM)](https://github.com/vishalkanaujiya/stock-price-prediction)**  
@@ -65,10 +65,29 @@ Predicted stock market trends using deep learning.
 
 ## 📊 GitHub Analytics  
 
+<h2 align="center">⚡ GitHub Stats & Achievements ⚡</h2>
+<br/>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishalkanaujiya&show_icons=true&theme=radical&count_private=true&border_radius=15&rank_icon=github" height="180em"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalkanaujiya&layout=compact&theme=radical&border_radius=15" height="180em"/>
+
+  <!-- GitHub Stats -->
+  <img src="https://github-readme-stats.vercel.app/api?username=vishalkanaujiya&show_icons=true&theme=radical&count_private=true&border_radius=15&rank_icon=percentile" height="170"/>
+  
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalkanaujiya&layout=compact&theme=radical&border_radius=15" height="170"/>
+
+  <br/><br/>
+
+  <!-- GitHub Streak -->
+  <img src="https://streak-stats.demolab.com?user=vishalkanaujiya&theme=radical&border_radius=15&date_format=j%20M%5B%20Y%5D" height="170"/>
+
+  <br/><br/>
+
+  <!-- Trophies -->
+  <img src="https://github-profile-trophy.vercel.app/?username=vishalkanaujiya&theme=radical&no-frame=true&margin-w=10&row=1&column=6" />
+
 </div>
+
 
 ---
 

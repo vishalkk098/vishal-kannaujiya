@@ -63,33 +63,7 @@ Predicted stock market trends using deep learning.
 
 ---
 
-## 📊 GitHub Analytics  
 
-<h2 align="center">⚡ GitHub Stats & Achievements ⚡</h2>
-<br/>
-
-<div align="center">
-
-  <!-- GitHub Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=vishalkanaujiya&show_icons=true&theme=radical&count_private=true&border_radius=15&rank_icon=percentile" height="170"/>
-  
-  <!-- Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalkanaujiya&layout=compact&theme=radical&border_radius=15" height="170"/>
-
-  <br/><br/>
-
-  <!-- GitHub Streak -->
-  <img src="https://streak-stats.demolab.com?user=vishalkanaujiya&theme=radical&border_radius=15&date_format=j%20M%5B%20Y%5D" height="170"/>
-
-  <br/><br/>
-
-  <!-- Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=vishalkanaujiya&theme=radical&no-frame=true&margin-w=10&row=1&column=6" />
-
-</div>
-
-
----
 
 ## 🏆 Achievements  
 
